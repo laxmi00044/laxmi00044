@@ -23,8 +23,8 @@ A set of browser-based projects: a portfolio showcase, a calculator with keyboar
 
 **Built with:** `HTML` · `CSS` · `JavaScript`
 
-### [🏥 Online Hospitality System](https://github.com/laxmi00044/Online-Hospitality-System)
-A static healthcare-themed website prototype with home, services, doctors, and contact pages.
+### [🏥 Healthcare Website Prototype](https://github.com/laxmi00044/Online-Hospitality-System)
+A static healthcare-themed website with home, services, doctors, and contact pages.
 
 **Built with:** `HTML` · `CSS` · `JavaScript`
 
@@ -33,13 +33,13 @@ A static healthcare-themed website prototype with home, services, doctors, and c
 **Mobile:** `Dart` · `Flutter` · `Provider` · `SharedPreferences` · `fl_chart`  
 **Web:** `HTML` · `CSS` · `JavaScript`
 
-## 📊 GitHub stats
+## 📊 GitHub at a glance
 
-| **4** | **5** | **0** | **1** |
+| **4** | **1** | **0** | **1** |
 |:---:|:---:|:---:|:---:|
-| Public repositories | Commit contributions in 2026 | Public stars | Followers |
+| Public repositories | 2026 project commits¹ | Public stars | Followers |
 
-*Snapshot checked December 21, 2026. The 5 commit contributions span 2 repositories; issue and pull-request contributions: 0.*
+¹ One commit contribution to a project repository in 2026; profile README commits are excluded. No public issue or pull-request contributions this year. Snapshot checked December 21, 2026.
 
 ---
 
